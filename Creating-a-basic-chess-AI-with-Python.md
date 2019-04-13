@@ -1,5 +1,3 @@
-# Creating a basic chess AI with Python
-
 October 29, 2014
 
 Recently, I made a chess program in Python and published the source on github here:
